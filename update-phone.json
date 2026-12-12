@@ -1,8 +1,8 @@
 {
-  "code": 11,
-  "name": "1.10-beta",
+  "code": 12,
+  "name": "1.11-beta",
   "apk": "SHS-Remote.apk",
-  "size": 1119543,
-  "sha256": "7df81bad509daa0800388236c4ca825811cba1e2ec1a149b204c54a09a2d2c72",
-  "notes": "زر الذهاب للسيارة وتنبيه الشحن"
+  "size": 1124219,
+  "sha256": "d18f5afde708c91c08de369098852a89cfdc16ef8f9aad3aba955fe37ffa3857",
+  "notes": "بطاقة تسخين مقعد السائق عن بعد (٠–٣)"
 }
