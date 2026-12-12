@@ -1,8 +1,8 @@
 {
-  "code": 68,
-  "name": "5.5.7",
+  "code": 69,
+  "name": "5.5.8",
   "apk": "SHS-Control.apk",
-  "size": 3788396,
-  "sha256": "43a3fecaa9b014757ef8dc3f77ef68cae2932d964661a37edc9b569b0aade565",
-  "notes": "إضافة بطاقة المطوّر في الإعدادات"
+  "size": 3788356,
+  "sha256": "c2cbd4fb9487935adb16ca73ff37b87e48d8653aee1284473cbaeca00cd200f3",
+  "notes": "بطاقة المطوّر في آخر الإعدادات بصورة صغيرة"
 }
