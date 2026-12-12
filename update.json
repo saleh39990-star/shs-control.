@@ -1,8 +1,8 @@
 {
-  "code": 67,
-  "name": "5.5.6",
+  "code": 68,
+  "name": "5.5.7",
   "apk": "SHS-Control.apk",
-  "size": 3706445,
-  "sha256": "980ffc9822fdf731763a3e09b6c1642be9f57faa6f2a08b36ddada80041d5ceb",
-  "notes": "إضافة زر تحديث التطبيق"
+  "size": 3788396,
+  "sha256": "43a3fecaa9b014757ef8dc3f77ef68cae2932d964661a37edc9b569b0aade565",
+  "notes": "إضافة بطاقة المطوّر في الإعدادات"
 }

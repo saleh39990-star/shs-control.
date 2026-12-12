@@ -1,5 +1,5 @@
 # SHS Control
 
-ملفات تحديث تطبيق SHS Control لسيارة Jaecoo J8 SHS (تجريبي).
-- `update.json`: رقم آخر نسخة وبصمتها.
-- `SHS-Control.apk`: آخر نسخة.
+ملفات تحديث تطبيقي SHS Control (السيارة) و SHS Remote (الجوال) لسيارة Jaecoo J8 SHS (تجريبي).
+- `update.json` + `SHS-Control.apk`: تطبيق السيارة.
+- `update-phone.json` + `SHS-Remote.apk`: تطبيق الجوال.
