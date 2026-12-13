@@ -1,8 +1,8 @@
 {
-  "code": 18,
-  "name": "1.17-beta",
+  "code": 19,
+  "name": "1.18-beta",
   "apk": "SHS-Remote.apk",
-  "size": 1150223,
-  "sha256": "917daba1feba2b1c56ae7dd2ccd71405693364d69ac29884126bf207cfa40f8c",
-  "notes": "إصلاح قصّ عناوين الأيقونات في الرئيسية"
+  "size": 1153298,
+  "sha256": "1d5aa6a3e4740d15a241ef51f493b92815aa4a94a320d25d5f621eacb7b66d8c",
+  "notes": "أزرار تجربة إيقاظ السيارة قبل تسخين المقعد"
 }
