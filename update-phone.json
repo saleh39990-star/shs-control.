@@ -1,8 +1,8 @@
 {
-  "code": 12,
-  "name": "1.11-beta",
+  "code": 13,
+  "name": "1.12-beta",
   "apk": "SHS-Remote.apk",
-  "size": 1124219,
-  "sha256": "d18f5afde708c91c08de369098852a89cfdc16ef8f9aad3aba955fe37ffa3857",
-  "notes": "بطاقة تسخين مقعد السائق عن بعد (٠–٣)"
+  "size": 1128799,
+  "sha256": "99511c66a0ffa73cfbc49c2d6db60be9aa14a5627fbbf25fb00382d2841d7a37",
+  "notes": "بطاقة تسجيل تغيّرات السيارة (بدء / علامة / إنهاء وإرسال)"
 }
