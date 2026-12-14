@@ -4,5 +4,6 @@
  "apk": "SHS-Control.apk",
  "size": 3559745,
  "sha256": "6bd1fb6d814bae9535d5e0fd053de354c29c651b87f0670f5de680b82367e27d",
- "notes": "• حذف قراءات المحرك من صفحة الوعر (لم تعطِ قيماً صحيحة على J8)"
+ "notes": "• حذف قراءات المحرك من صفحة الوعر (لم تعطِ قيماً صحيحة على J8)",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./6bc42da5ce6421c4ab02f2b111882325e910f822/SHS-Control.apk"
 }
