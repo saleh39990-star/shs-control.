@@ -4,5 +4,6 @@
  "apk": "SHS-Control.apk",
  "size": 3917599,
  "sha256": "6c95e02814e796470d2b6b0a5b3e990189b074803cf2f8ad1f0020dbdecbf19b",
- "notes": "• المدى الكهربائي الحقيقي تحت البطارية (من أجزاء EV فقط)\n• ملخص الرحلة عند انتهائها، أو «آخر رحلة» في الرئيسية"
+ "notes": "• المدى الكهربائي الحقيقي تحت البطارية (من أجزاء EV فقط)\n• ملخص الرحلة عند انتهائها، أو «آخر رحلة» في الرئيسية",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./ba320b5c9bb1a7dc69d612d69386103e75a9a63b/SHS-Control.apk"
 }
