@@ -1,9 +1,8 @@
 {
- "code": 108,
- "name": "5.5.47",
+ "code": 109,
+ "name": "5.5.48",
  "apk": "SHS-Control.apk",
- "size": 3606769,
- "sha256": "81c98f34b8c6273ba5ed360f0f63bf0c3f3e7b04df78d2f4ef5d6ac6f010ead2",
- "notes": "• «وضع التخييم» صار عنصراً في محرّر الأوضاع (تشغيل/إنهاء): أضفه لأي وضع مخصص، ويُنفَّذ بعد بقية الخطوات",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./4f5a65e21a541efee120161b3f86209d7762951e/SHS-Control.apk"
+ "size": 3607157,
+ "sha256": "71603fc4d82692021eabe39c3751f4cc2de1a7e6e47f5a0c4852d3e85670e6dd",
+ "notes": "• وضع التخييم يعمل مع V2L: يقبل التشغيل والسيارة على V2L بدل READY، ولا ينتهي ما دام V2L مركّباً، ويظهر ⚡ V2L في الشاشة السوداء"
 }
