@@ -1,9 +1,8 @@
 {
- "code": 100,
- "name": "5.5.39",
+ "code": 101,
+ "name": "5.5.40",
  "apk": "SHS-Control.apk",
- "size": 3579533,
- "sha256": "cacf481cbd19af5545e74a29058e80154c3e7369facde9292d9315b533d619c8",
- "notes": "• إصلاح الماوس: التطبيق يقرأ وصف الماوس نفسه ليعرف مكان الحركة والأزرار (لماوسات الألعاب مثل Corsair)",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./7e342de35253bc351be98c71ec148903581ed5e0/SHS-Control.apk"
+ "size": 3579977,
+ "sha256": "d5b90dc273a92d92980839ed086b5047592c8ad1785aae836c1b0688f95b8eee",
+ "notes": "• مؤشر الماوس صار يظهر فوق لوحة الاختصارات العلوية ولوحة المكيّف السفلية"
 }
