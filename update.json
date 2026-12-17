@@ -1,9 +1,8 @@
 {
- "code": 96,
- "name": "5.5.35",
+ "code": 97,
+ "name": "5.5.36",
  "apk": "SHS-Control.apk",
- "size": 3559745,
- "sha256": "6bd1fb6d814bae9535d5e0fd053de354c29c651b87f0670f5de680b82367e27d",
- "notes": "• حذف قراءات المحرك من صفحة الوعر (لم تعطِ قيماً صحيحة على J8)",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./6bc42da5ce6421c4ab02f2b111882325e910f822/SHS-Control.apk"
+ "size": 3560697,
+ "sha256": "791a0690b7a037e8b1e337b476d65b06b4958cfd2aca4c1194f8a0933ddeba10",
+ "notes": "• بعد إطفاء السيارة بـ10 دقائق: يرسل التطبيق آخر حالة «مركونة» ثم يقطع الاتصال بالجوال ويخفّف نشاطه، ويعود فور تشغيل السيارة"
 }
