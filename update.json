@@ -4,5 +4,6 @@
  "apk": "SHS-Control.apk",
  "size": 3606769,
  "sha256": "81c98f34b8c6273ba5ed360f0f63bf0c3f3e7b04df78d2f4ef5d6ac6f010ead2",
- "notes": "• «وضع التخييم» صار عنصراً في محرّر الأوضاع (تشغيل/إنهاء): أضفه لأي وضع مخصص، ويُنفَّذ بعد بقية الخطوات"
+ "notes": "• «وضع التخييم» صار عنصراً في محرّر الأوضاع (تشغيل/إنهاء): أضفه لأي وضع مخصص، ويُنفَّذ بعد بقية الخطوات",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./4f5a65e21a541efee120161b3f86209d7762951e/SHS-Control.apk"
 }
