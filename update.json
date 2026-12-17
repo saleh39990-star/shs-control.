@@ -1,9 +1,8 @@
 {
- "code": 104,
- "name": "5.5.43",
+ "code": 105,
+ "name": "5.5.44",
  "apk": "SHS-Control.apk",
- "size": 3586141,
- "sha256": "0d87d8862b89b6dc90b991a32ccb38e0eb24e27b5853e66c858dc4779bce105f",
- "notes": "• مؤشر القير P R N D في الشاشة الرئيسية تحت اسم وضع القيادة",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./a6b1fa958dc1c0218fc73795567aaadb9cbcfb3b/SHS-Control.apk"
+ "size": 3587481,
+ "sha256": "5883ce8b418d009fd60b0d7c491d6f4bc565bebd41d76b62f35e86e6b61c268a",
+ "notes": "• مؤشر القير يتحدّث كل نصف ثانية، وتحرّك قليلاً لليسار"
 }
