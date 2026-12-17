@@ -1,9 +1,8 @@
 {
- "code": 117,
- "name": "5.5.56-lite",
+ "code": 118,
+ "name": "5.5.57-lite",
  "apk": "SHS-Control-Lite.apk",
- "size": 3885511,
- "sha256": "adb83faebb29f6a126f597d272cf0deb6774c9c515fb7d5983749a1fc6df458f",
- "notes": "• أول نسخة Lite: بدون ربط الجوال وبدون وضع التخييم والانتظار\n• خيار نوع السيارة: هايبرد أو بنزين",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./91b290539cbc41d2da2ad2ed9c5dfdb87eb1102d/SHS-Control-Lite.apk"
+ "size": 3889047,
+ "sha256": "881258882491a4e5f4e30b9a6d2b0cd6a422049668e5a650ecdc9bb064caad72",
+ "notes": "• رجع ربط الجوال ووضع التخييم والانتظار\n• تنبيه أول تشغيل\n• سيارة البنزين: الجوال يخفي البطارية ونمط الطاقة"
 }

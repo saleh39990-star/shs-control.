@@ -1,9 +1,8 @@
 {
- "code": 117,
- "name": "5.5.56",
+ "code": 118,
+ "name": "5.5.57",
  "apk": "SHS-Control.apk",
- "size": 3886783,
- "sha256": "b714152977005f5f6848711aad27e28fa0d6485908a8390dc448c775f0b4dc9f",
- "notes": "• خيار جديد في الإعدادات ← السيارة: «سيارة بنزين (بدون هايبرد)» يخفي البطارية وEV/HEV والشحن الإجباري",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./91b290539cbc41d2da2ad2ed9c5dfdb87eb1102d/SHS-Control.apk"
+ "size": 3888675,
+ "sha256": "2c1527ed9c645efb3136b0600c9c22c55e47d6e08bc2595eb5dddf6c8365026b",
+ "notes": "• الشاشة ترسل نوع السيارة لتطبيق الجوال"
 }

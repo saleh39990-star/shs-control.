@@ -1,9 +1,8 @@
 {
- "code": 25,
- "name": "1.24-beta",
+ "code": 26,
+ "name": "1.25-beta",
  "apk": "SHS-Remote.apk",
- "size": 1099961,
- "sha256": "91080aeb6ab36226a97004a7df6e6444cb856d3dde4453e54b0d8f34f687ad5f",
- "notes": "• بطاقة «وضع الانتظار شغّال»\n• إصلاح انكسار سطر الحالة (الآن 64% في سطر مستقل)\n• نسبة البطارية لم تعد فوق صورة السيارة",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./91b290539cbc41d2da2ad2ed9c5dfdb87eb1102d/SHS-Remote.apk"
+ "size": 1101153,
+ "sha256": "aae4d688e3e37613e78050b0bc2bb21fa043768dcd105b044a755e60a4e89f87",
+ "notes": "• دعم سيارات البنزين: تختفي البطارية ونمط الطاقة وتنبيه الشحن\n• تنبيه أول تشغيل"
 }
