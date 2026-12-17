@@ -4,5 +4,6 @@
  "apk": "SHS-Control.apk",
  "size": 3580913,
  "sha256": "cd7d9ba4e6193dab2213b14f7cd7926f3e57e8a3d476e5885ce054cbdcd5c107",
- "notes": "• شكل جديد لمؤشر الماوس بألوان ثيم التطبيق\n• فحص أجهزة الإدخال يبيّن طبقة المؤشر"
+ "notes": "• شكل جديد لمؤشر الماوس بألوان ثيم التطبيق\n• فحص أجهزة الإدخال يبيّن طبقة المؤشر",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./c274f5da3e7fdb539ca4825a5b7710248911be7b/SHS-Control.apk"
 }
