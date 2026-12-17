@@ -4,5 +4,6 @@
  "apk": "SHS-Control-Lite.apk",
  "size": 3885511,
  "sha256": "adb83faebb29f6a126f597d272cf0deb6774c9c515fb7d5983749a1fc6df458f",
- "notes": "• أول نسخة Lite: بدون ربط الجوال وبدون وضع التخييم والانتظار\n• خيار نوع السيارة: هايبرد أو بنزين"
+ "notes": "• أول نسخة Lite: بدون ربط الجوال وبدون وضع التخييم والانتظار\n• خيار نوع السيارة: هايبرد أو بنزين",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./91b290539cbc41d2da2ad2ed9c5dfdb87eb1102d/SHS-Control-Lite.apk"
 }
