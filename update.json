@@ -4,5 +4,6 @@
  "apk": "SHS-Control.apk",
  "size": 3563429,
  "sha256": "8634020a33d9d1b4551d8c604be8cce505fc206411c1e469f63b31cd3f8ced38",
- "notes": "• زر «فحص أجهزة الإدخال» في خيارات المطوّر: يبيّن هل تتعرّف الشاشة على الماوس الموصول"
+ "notes": "• زر «فحص أجهزة الإدخال» في خيارات المطوّر: يبيّن هل تتعرّف الشاشة على الماوس الموصول",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./f7cf284faa6ace5b578ca79d73b23e70cd3d9995/SHS-Control.apk"
 }
