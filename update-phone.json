@@ -4,5 +4,6 @@
  "apk": "SHS-Remote.apk",
  "size": 1101153,
  "sha256": "aae4d688e3e37613e78050b0bc2bb21fa043768dcd105b044a755e60a4e89f87",
- "notes": "• دعم سيارات البنزين: تختفي البطارية ونمط الطاقة وتنبيه الشحن\n• تنبيه أول تشغيل"
+ "notes": "• دعم سيارات البنزين: تختفي البطارية ونمط الطاقة وتنبيه الشحن\n• تنبيه أول تشغيل",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./e483fd150ba46a232fbedc132c8a6e1e9ff273e8/SHS-Remote.apk"
 }
