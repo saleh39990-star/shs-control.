@@ -4,5 +4,6 @@
  "apk": "SHS-Control.apk",
  "size": 3607157,
  "sha256": "71603fc4d82692021eabe39c3751f4cc2de1a7e6e47f5a0c4852d3e85670e6dd",
- "notes": "• وضع التخييم يعمل مع V2L: يقبل التشغيل والسيارة على V2L بدل READY، ولا ينتهي ما دام V2L مركّباً، ويظهر ⚡ V2L في الشاشة السوداء"
+ "notes": "• وضع التخييم يعمل مع V2L: يقبل التشغيل والسيارة على V2L بدل READY، ولا ينتهي ما دام V2L مركّباً، ويظهر ⚡ V2L في الشاشة السوداء",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./ca5e599f658338b444b33bc05c41c6f59a2affa7/SHS-Control.apk"
 }
