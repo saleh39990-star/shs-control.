@@ -1,9 +1,8 @@
 {
- "code": 105,
- "name": "5.5.44",
+ "code": 106,
+ "name": "5.5.45",
  "apk": "SHS-Control.apk",
- "size": 3587481,
- "sha256": "5883ce8b418d009fd60b0d7c491d6f4bc565bebd41d76b62f35e86e6b61c268a",
- "notes": "• مؤشر القير يتحدّث كل نصف ثانية، وتحرّك قليلاً لليسار",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./92d6bf5e7d35fab2ebe211d16f17d9c38d72b149/SHS-Control.apk"
+ "size": 3604117,
+ "sha256": "5ee14a1731afa3d33f031bdb203326a06b02d45cb1cca8b215b862614e7e3bda",
+ "notes": "• وضع التخييم في «أوضاعي»: يقفل السيارة وهي READY على P، وشاشة سوداء بالساعة والبطارية وحالة القفل\n• الجوال يفتح السيارة أو يقفلها وقت التخييم بأمر مشفّر لا يتكرر"
 }
