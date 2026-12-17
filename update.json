@@ -1,9 +1,8 @@
 {
- "code": 101,
- "name": "5.5.40",
+ "code": 102,
+ "name": "5.5.41",
  "apk": "SHS-Control.apk",
- "size": 3579977,
- "sha256": "d5b90dc273a92d92980839ed086b5047592c8ad1785aae836c1b0688f95b8eee",
- "notes": "• مؤشر الماوس صار يظهر فوق لوحة الاختصارات العلوية ولوحة المكيّف السفلية",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./7b239116cc04bf0727c1f16fe715d220860773a1/SHS-Control.apk"
+ "size": 3580913,
+ "sha256": "cd7d9ba4e6193dab2213b14f7cd7926f3e57e8a3d476e5885ce054cbdcd5c107",
+ "notes": "• شكل جديد لمؤشر الماوس بألوان ثيم التطبيق\n• فحص أجهزة الإدخال يبيّن طبقة المؤشر"
 }
