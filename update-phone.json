@@ -4,5 +4,6 @@
  "apk": "SHS-Remote.apk",
  "size": 1098769,
  "sha256": "774a62e268270a95dd7e69de7c162547040fc6a835f5e4ecda996689fc105155",
- "notes": "وضع التخييم: زر فتح/قفل السيارة يظهر حين تكون السيارة في وضع التخييم."
+ "notes": "وضع التخييم: زر فتح/قفل السيارة يظهر حين تكون السيارة في وضع التخييم.",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./7fa3cb784520f4f99b48fe033e23cbae679f490b/SHS-Remote.apk"
 }
