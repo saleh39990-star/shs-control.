@@ -1,9 +1,8 @@
 {
- "code": 123,
- "name": "5.5.62",
+ "code": 124,
+ "name": "5.5.63",
  "apk": "SHS-Control.apk",
- "size": 3954379,
- "sha256": "7df65859e8e51c29641d382ad6cd9ab5b7995cefbe74f1a3ec91df2a7a5f83b8",
- "notes": "• خريطة الرحلات أسرع وأنعم في التكبير والسحب\n• انزلاق بعد السحب، ضغطتين للتكبير، ضغطة بإصبعين للتصغير",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./6021f6372cb07bcdb6e19ec39aa50d860c5f9b88/SHS-Control.apk"
+ "size": 3975259,
+ "sha256": "66ac8eec735a583431cd16b8dde6a14a659938a29c9fe347435d5b4e96488117",
+ "notes": "• نسبة EV والاسترجاع في كل رحلة\n• مقارنة الرحلات على نفس الطريق\n• تقرير الشهر\n• شاشة القيادة المبسّطة"
 }
