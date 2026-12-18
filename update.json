@@ -1,9 +1,8 @@
 {
- "code": 130,
- "name": "5.5.69",
+ "code": 131,
+ "name": "5.5.70",
  "apk": "SHS-Control.apk",
- "size": 4015925,
- "sha256": "5de42165849b6d845dfda1220aa780388b0da1613b91155ee1650163f50194a6",
- "notes": "إلغاء التصميم الجديد، وتنعيم دوران البوصلة في الرئيسية والوعر والخبير",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./f69b64754bccdc843d7a2665680eee50efae7a28/SHS-Control.apk"
+ "size": 4018209,
+ "sha256": "8142496c036acba9639bf1d4ee84f8b49134b66fa16fafc56d7f867ede509243",
+ "notes": "خطوط تضاريس عشوائية للزينة في خريطة المسار"
 }
