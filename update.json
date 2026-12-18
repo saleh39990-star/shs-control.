@@ -1,9 +1,8 @@
 {
- "code": 127,
- "name": "5.5.66",
+ "code": 128,
+ "name": "5.5.67",
  "apk": "SHS-Control.apk",
- "size": 3997027,
- "sha256": "9507e1540d16e0a96ae23aa8c50197b9c30928240d8f5754712f9fa899ee04b1",
- "notes": "إصلاح إرسال التطبيق من الجوال: اتصالات متعددة، منفذ ثابت 8765، سجل مباشر وفحص ذاتي، واختيار عنوان الشبكة",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./b516c2618915d8991cd2c83c801c9f3a7f7019c3/SHS-Control.apk"
+ "size": 4003291,
+ "sha256": "8f52dfaaff8abe048a352321e2389594504bd578bc69c5ad72384949344fd33e",
+ "notes": "وضع التخفي مع زاوية فتح مخفية، إزالة LibreTube واختصار يوتيوب، إصلاح تكرار التطبيقات"
 }
