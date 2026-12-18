@@ -1,9 +1,8 @@
 {
- "code": 132,
- "name": "5.5.71",
+ "code": 133,
+ "name": "5.5.72",
  "apk": "SHS-Control.apk",
- "size": 4018201,
- "sha256": "78a8003faeed6e3a7de4086129ced9e057a616218a54047aa354d8a1270f1d5c",
- "notes": "تكبير القائمة الصغيرة عند البطاقات (خيارات أكبر وأسهل للضغط أثناء القيادة)",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./2f3c8b5ab407a052b72db86d4bb3c0e8e9307c9f/SHS-Control.apk"
+ "size": 4028433,
+ "sha256": "ead8446dcc0b84a81f197219bd5d6b9fd203f273833efcfda054ad2e350034c5",
+ "notes": "حلقة القيادة: زر «السيارة | أوضاعي» لعرض أوضاعك على الحلقة · رئيسية مبسّطة وأوسع (تُطفأ من الإعدادات) · المربع المخفي أكبر ويتحرك بحرية"
 }
