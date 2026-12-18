@@ -4,5 +4,6 @@
  "apk": "SHS-Control.apk",
  "size": 3975259,
  "sha256": "66ac8eec735a583431cd16b8dde6a14a659938a29c9fe347435d5b4e96488117",
- "notes": "• نسبة EV والاسترجاع في كل رحلة\n• مقارنة الرحلات على نفس الطريق\n• تقرير الشهر\n• شاشة القيادة المبسّطة"
+ "notes": "• نسبة EV والاسترجاع في كل رحلة\n• مقارنة الرحلات على نفس الطريق\n• تقرير الشهر\n• شاشة القيادة المبسّطة",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./1ae3457104ab04f401ceda63086d7fc051696792/SHS-Control.apk"
 }
