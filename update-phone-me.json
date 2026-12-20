@@ -1,9 +1,8 @@
 {
- "code": 32,
- "name": "1.30.1-beta",
+ "code": 33,
+ "name": "1.30.2-beta",
  "apk": "SHS-Remote-Me.apk",
- "size": 1155633,
- "sha256": "53ee57774cf505027e3fa70d032b7f3261ae405e80c58a1def79100e8b7cd300",
- "notes": "• إصلاح الويدجت: «تعذّر إضافة التطبيق المصغر». احذف الويدجت القديم وأضفه من جديد",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./3f216a93efc05b622ac9f0dd8a28d40292064f94/SHS-Remote-Me.apk"
+ "size": 1155621,
+ "sha256": "ca5cb74fec9e06e458720bee5c401fb1fb3a44799772f750a43bd833e40e708f",
+ "notes": "• إصلاح الودجت. احذف القديم وأضفه من جديد"
 }
