@@ -1,9 +1,9 @@
 {
- "code": 136,
- "name": "5.5.75",
+ "code": 137,
+ "name": "5.5.76",
  "apk": "SHS-Control.apk",
- "size": 4049245,
- "sha256": "11d5b300e5093745c037606ccc97a54ae458bfc3186164c0bb10ca86231e7e5d",
- "notes": "وسيط خاص اختياري (سيرفر منزلك) لربط السيارة بالجوال: الإعدادات ← تطبيق الجوال ← الوسيط الخاص، مع زر اختبار الاتصال",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./188358574b2681cb3bb6852e2db4d04eb565d9c3/SHS-Control.apk"
+ "size": 4057041,
+ "sha256": "909b6e3ae654d9e186665603e5122426f80400a497c06efa1e4aa59e6f48f664",
+ "notes": "تصميم جديد تجريبي (بيتا) من الإعدادات ← المظهر ← التصميم، وترتيب الإعدادات وقائمة المطوّر في قائمة جانبية، وإصلاح زر «القيادة» أثناء تسجيل الرحلة، وإصلاح انهيار +/− في تذكير التخييم والانتظار",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./ba7cdfc87c67d7f21d789bfadd74859251947bbc/SHS-Control.apk"
 }
