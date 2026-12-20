@@ -1,9 +1,8 @@
 {
- "code": 31,
- "name": "1.30-beta",
+ "code": 32,
+ "name": "1.30.1-beta",
  "apk": "SHS-Remote-Me.apk",
- "size": 1155629,
- "sha256": "9afb0036fb343e9341679c25034552b8ba2b562c3b5f1c95dcc8fc152e4bd5ad",
- "notes": "• وسيط خاص اختياري (سيرفر منزلك): الإعدادات ← الوسيط الخاص، مع زر اختبار الاتصال\n• يُجرَّب سيرفرك أولاً ثم يرجع للعام تلقائياً",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./188358574b2681cb3bb6852e2db4d04eb565d9c3/SHS-Remote-Me.apk"
+ "size": 1155633,
+ "sha256": "53ee57774cf505027e3fa70d032b7f3261ae405e80c58a1def79100e8b7cd300",
+ "notes": "• إصلاح الويدجت: «تعذّر إضافة التطبيق المصغر». احذف الويدجت القديم وأضفه من جديد"
 }
