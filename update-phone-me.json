@@ -4,5 +4,6 @@
  "apk": "SHS-Remote-Me.apk",
  "size": 1155621,
  "sha256": "ca5cb74fec9e06e458720bee5c401fb1fb3a44799772f750a43bd833e40e708f",
- "notes": "• إصلاح الودجت. احذف القديم وأضفه من جديد"
+ "notes": "• إصلاح الودجت. احذف القديم وأضفه من جديد",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./bcf1f539bd9430d25a2de6289aeb2d03d72d3f0b/SHS-Remote-Me.apk"
 }
