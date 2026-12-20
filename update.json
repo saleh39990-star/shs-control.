@@ -1,9 +1,9 @@
 {
- "code": 138,
- "name": "5.5.77",
+ "code": 139,
+ "name": "5.5.78",
  "apk": "SHS-Control.apk",
- "size": 4086757,
- "sha256": "5011e33f0cd1641208143d4f6db0b9628c66619a2a27c3b9f00cce1af5356349",
- "notes": "تحديث التصميم التجريبي (بيتا): رئيسية جديدة «المشهد»، وصفحة وعر بعدادات ميلان وبوصلة أوضح وزر «مسح أعلى ميلان». يتفعّل من الإعدادات ← المظهر ← التصميم",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./6a2404c1df667aeb05fa696552ddde3e6bf02614/SHS-Control.apk"
+ "size": 4093993,
+ "sha256": "e5fb89370558a1e72f2c7a9d746a423903dbf85ca509170f6eecb81fb30c2ed8",
+ "notes": "التصميم التجريبي (بيتا): ترتيب مواضع الشارات ونقاطها على السيارة (ضغطة مطوّلة على «المزيد» ← «ترتيب المواضع»)، وحالة الجوال بجانب «الرحلة الحالية»، وإزالة عدّاد المسافة الأحمر، وتصغير اسم وضع القيادة",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./bb9c391c239e3ea2f049bfbfecfa02ef9ee4981c/SHS-Control.apk"
 }
