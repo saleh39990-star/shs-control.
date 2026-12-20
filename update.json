@@ -1,9 +1,9 @@
 {
- "code": 139,
- "name": "5.5.78",
+ "code": 140,
+ "name": "5.5.79",
  "apk": "SHS-Control.apk",
- "size": 4093993,
- "sha256": "e5fb89370558a1e72f2c7a9d746a423903dbf85ca509170f6eecb81fb30c2ed8",
- "notes": "التصميم التجريبي (بيتا): ترتيب مواضع الشارات ونقاطها على السيارة (ضغطة مطوّلة على «المزيد» ← «ترتيب المواضع»)، وحالة الجوال بجانب «الرحلة الحالية»، وإزالة عدّاد المسافة الأحمر، وتصغير اسم وضع القيادة",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./bb9c391c239e3ea2f049bfbfecfa02ef9ee4981c/SHS-Control.apk"
+ "size": 4095401,
+ "sha256": "3959880ea795333855ea74f74de3de382976136f9b2aa7e2c330b37a45e425f9",
+ "notes": "• الرئيسية تشيل 4 اختصارات إضافية بدل 2\n• أسماء الاختصارات الطويلة تظهر كاملة\n• اسم وضع القيادة بحجم حروف القير\n• إصلاح بطاقة تسجيل المسار المقصوصة",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./a0c3a3da1a34e39a2cb794ce18c3631ae657538f/SHS-Control.apk"
 }
