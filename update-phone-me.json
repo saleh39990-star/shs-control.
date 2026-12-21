@@ -1,9 +1,9 @@
 {
- "code": 33,
- "name": "1.30.2-beta",
+ "code": 34,
+ "name": "1.31.0-beta",
  "apk": "SHS-Remote-Me.apk",
- "size": 1155621,
- "sha256": "ca5cb74fec9e06e458720bee5c401fb1fb3a44799772f750a43bd833e40e708f",
- "notes": "• إصلاح الودجت. احذف القديم وأضفه من جديد",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./bcf1f539bd9430d25a2de6289aeb2d03d72d3f0b/SHS-Remote-Me.apk"
+ "size": 1170497,
+ "sha256": "12a5afe47e107463343dda38ccdd34e98ae6dc57aba1b16a281a0e9b2fcc5ce2",
+ "notes": "• لوح اللمس: حرّك مؤشر الماوس على شاشة السيارة من الجوال (بلوتوث)\n• اقترن بالسيارة من إعدادات البلوتوث ثم افتح «لوح اللمس» من الرئيسية",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./7473791e1753b5b875cf0a6beb3df4f29abc4f1b/SHS-Remote-Me.apk"
 }

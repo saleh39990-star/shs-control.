@@ -1,9 +1,9 @@
 {
- "code": 142,
- "name": "5.5.81",
+ "code": 143,
+ "name": "5.5.82",
  "apk": "SHS-Control.apk",
- "size": 4138697,
- "sha256": "51d988d570c20f072a2ce87b5b2a6995c5092e1ad24bec8564b2eefc4db14a68",
- "notes": "• أيقونة تدل على وظيفة كل اختصار (بطارية، شاحن، تعليق، مقعد، مقود، مرآة، نافذة وغيرها)\n• «المزيد» بشبكة أيقونات في التصميمين\n• إصلاح ترتيب أقرب الأماكن عند وجود حروف لاتينية في الاسم",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./ac54b366337eac1b239ce8fc2c841a30c185c4a5/SHS-Control.apk"
+ "size": 4146381,
+ "sha256": "95a19a1077e786b67d568d068eea507377d36eac2b60b2150516525217e1c7c9",
+ "notes": "• لوح اللمس من الجوال: الجوال المقترن بالسيارة يحرّك مؤشر الماوس ويضغط ويمرّر (بلوتوث، لركاب المقعد الخلفي)\n• مفتاح تشغيل وإيقاف اللوح في الإعدادات",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./7473791e1753b5b875cf0a6beb3df4f29abc4f1b/SHS-Control.apk"
 }
