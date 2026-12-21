@@ -1,9 +1,9 @@
 {
- "code": 145,
- "name": "5.5.84",
+ "code": 146,
+ "name": "5.5.85",
  "apk": "SHS-Control.apk",
- "size": 4149497,
- "sha256": "5e8eabe115a8fd88be862bff9d5c56c985610520f76a23b4e980e1fddce044b3",
- "notes": "• لوح اللمس: تغيير اتجاه الاتصال البلوتوثي — الجوال يستمع والسيارة تتصل به (لأن الشاشة قد تقيّد استقبال الاتصالات)\n• تتصل السيارة عند فتح «لوح اللمس» في الجوال (إشارة عبر قناة الربط)، وفحص أجهزة الإدخال يعرض نتيجة الاتصال الصادر",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./1ca56e103bd7dfcc30a70ccfeb4c2cd919c87f9d/SHS-Control.apk"
+ "size": 4150773,
+ "sha256": "6beffe9c9a8e6f6571f7ab1a61017a44c32a2f2d08e399caf28674fcffd51724",
+ "notes": "• لوح اللمس: مؤشر أنعم — حركة السيارة تُجمَع وتُرسم مرة لكل إطار شاشة مع تنعيم، بدل تحديث عند كل حزمة",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./0b1330e20e4de596fd76385a38036a5ba07a67c2/SHS-Control.apk"
 }

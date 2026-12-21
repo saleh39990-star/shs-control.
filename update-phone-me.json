@@ -1,9 +1,9 @@
 {
- "code": 36,
- "name": "1.31.2-beta",
+ "code": 37,
+ "name": "1.31.3-beta",
  "apk": "SHS-Remote-Me.apk",
- "size": 1172289,
- "sha256": "55b3ebc4ff08083f1eda4fb82138bec5761ab4a99f6855d0e160ac23b810163d",
- "notes": "• لوح اللمس: الجوال يستمع الآن والسيارة تتصل به، وزر «إعادة» بدل اختيار السيارة\n• يلزم تحديث تطبيق السيارة إلى 5.5.84 ليعمل",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./1ca56e103bd7dfcc30a70ccfeb4c2cd919c87f9d/SHS-Remote-Me.apk"
+ "size": 1170301,
+ "sha256": "38c17b57074160c9a0da45f0a951ef64402b013bb8b5fde0abc4cd4ade487ee6",
+ "notes": "• لوح اللمس: إرسال الحركة بإيقاع ثابت (حوالي 60 حزمة/ث) وبكتابة واحدة لكل حزمة، لحركة أنعم\n• يلزم تحديث تطبيق السيارة إلى 5.5.85",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./0b1330e20e4de596fd76385a38036a5ba07a67c2/SHS-Remote-Me.apk"
 }
