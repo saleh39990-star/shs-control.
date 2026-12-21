@@ -1,9 +1,9 @@
 {
- "code": 143,
- "name": "5.5.82",
+ "code": 144,
+ "name": "5.5.83",
  "apk": "SHS-Control.apk",
- "size": 4146381,
- "sha256": "95a19a1077e786b67d568d068eea507377d36eac2b60b2150516525217e1c7c9",
- "notes": "• لوح اللمس من الجوال: الجوال المقترن بالسيارة يحرّك مؤشر الماوس ويضغط ويمرّر (بلوتوث، لركاب المقعد الخلفي)\n• مفتاح تشغيل وإيقاف اللوح في الإعدادات",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./7473791e1753b5b875cf0a6beb3df4f29abc4f1b/SHS-Control.apk"
+ "size": 4147985,
+ "sha256": "4855bf67bdf90ca769d704b45b87c847fc57d5925b2165c1ce5ff0106b8ce7fa",
+ "notes": "• إصلاح اتصال لوح اللمس: الشاشة تقبل الآن الاتصال البلوتوثي الآمن وغير الآمن (التشفير والمصادقة المتبادلة كما هي)\n• فحص أجهزة الإدخال يعرض حالة خادم لوح اللمس وآخر محاولة اتصال",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./1f48297d2e1cf147442adf0b6632baab885c8520/SHS-Control.apk"
 }

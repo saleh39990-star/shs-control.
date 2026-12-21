@@ -1,9 +1,9 @@
 {
- "code": 34,
- "name": "1.31.0-beta",
+ "code": 35,
+ "name": "1.31.1-beta",
  "apk": "SHS-Remote-Me.apk",
- "size": 1170497,
- "sha256": "12a5afe47e107463343dda38ccdd34e98ae6dc57aba1b16a281a0e9b2fcc5ce2",
- "notes": "• لوح اللمس: حرّك مؤشر الماوس على شاشة السيارة من الجوال (بلوتوث)\n• اقترن بالسيارة من إعدادات البلوتوث ثم افتح «لوح اللمس» من الرئيسية",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./7473791e1753b5b875cf0a6beb3df4f29abc4f1b/SHS-Remote-Me.apk"
+ "size": 1172289,
+ "sha256": "fca70411396a27812bbeebc01fe66e21d08ca2ad43bdce1688a123aa5e2608f5",
+ "notes": "• لوح اللمس: يجرّب قناة بلوتوث آمنة ثم غير آمنة تلقائياً\n• عند فشل الاتصال اضغط على الحالة لعرض تفاصيل الخطأ كاملة ونسخها",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./1f48297d2e1cf147442adf0b6632baab885c8520/SHS-Remote-Me.apk"
 }
