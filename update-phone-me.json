@@ -1,9 +1,9 @@
 {
- "code": 35,
- "name": "1.31.1-beta",
+ "code": 36,
+ "name": "1.31.2-beta",
  "apk": "SHS-Remote-Me.apk",
  "size": 1172289,
- "sha256": "fca70411396a27812bbeebc01fe66e21d08ca2ad43bdce1688a123aa5e2608f5",
- "notes": "• لوح اللمس: يجرّب قناة بلوتوث آمنة ثم غير آمنة تلقائياً\n• عند فشل الاتصال اضغط على الحالة لعرض تفاصيل الخطأ كاملة ونسخها",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./1f48297d2e1cf147442adf0b6632baab885c8520/SHS-Remote-Me.apk"
+ "sha256": "55b3ebc4ff08083f1eda4fb82138bec5761ab4a99f6855d0e160ac23b810163d",
+ "notes": "• لوح اللمس: الجوال يستمع الآن والسيارة تتصل به، وزر «إعادة» بدل اختيار السيارة\n• يلزم تحديث تطبيق السيارة إلى 5.5.84 ليعمل",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./1ca56e103bd7dfcc30a70ccfeb4c2cd919c87f9d/SHS-Remote-Me.apk"
 }
