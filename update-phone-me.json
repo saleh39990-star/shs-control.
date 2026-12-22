@@ -1,9 +1,9 @@
 {
- "code": 41,
- "name": "1.32.1-beta",
+ "code": 42,
+ "name": "1.32.2-beta",
  "apk": "SHS-Remote-Me.apk",
- "size": 1519942,
- "sha256": "51f876dcff7c49c4634780432732a8e64d1d684acaddd49fec7a1ecb71765b6e",
- "notes": "• صورة السيارة في الودجت صارت أكبر بمرتين تقريباً وتعبّي الفراغ\n• النسبة فوق وتحتها المدى والوضع والوقت\n• نفس الشكل في المقاس الكبير مع آخر رحلة وآخر تنبيه",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./1675bfa7b480a29063f9dfc623ca033389d5f711/SHS-Remote-Me.apk"
+ "size": 1681246,
+ "sha256": "9d1645288babd4a4a40359531172ad6e36217458be5be9dd9dfbcc92f5c9eaff",
+ "notes": "• انشالت اللوحة من صورة السيارة في التطبيق والودجت",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./5cf73ead1794d3c58dcfed94db2240a1fa6b5e30/SHS-Remote-Me.apk"
 }
