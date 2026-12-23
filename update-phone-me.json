@@ -1,9 +1,9 @@
 {
- "code": 42,
- "name": "1.32.2-beta",
+ "code": 43,
+ "name": "1.33.0-beta",
  "apk": "SHS-Remote-Me.apk",
- "size": 1681246,
- "sha256": "9d1645288babd4a4a40359531172ad6e36217458be5be9dd9dfbcc92f5c9eaff",
- "notes": "• انشالت اللوحة من صورة السيارة في التطبيق والودجت",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./5cf73ead1794d3c58dcfed94db2240a1fa6b5e30/SHS-Remote-Me.apk"
+ "size": 1690242,
+ "sha256": "435cd66e64176f6e1a7b41426b827b8caa22dc941346d384662094708b4cde86",
+ "notes": "• الكتابة في السيارة: من «لوح اللمس» المس مربع الكتابة واكتب من لوحة مفاتيح جوالك، والنص يطلع في السيارة وأنت تكتب (حدّث تطبيق السيارة إلى 5.5.93 معه)\n• لوح اللمس والجوال بالعرض صار أكبر، والأزرار جنبه",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./012b7499284ae37207a008b3d800673695e13072/SHS-Remote-Me.apk"
 }
