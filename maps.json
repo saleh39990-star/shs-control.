@@ -1,0 +1,152 @@
+{
+ "v": 1,
+ "packs": [
+  {
+   "id": "jubail",
+   "name": "الجبيل والدمام",
+   "en": "Jubail and Dammam",
+   "date": "2026-11",
+   "size": 76979953,
+   "sha256": "88526b4a1487654a43aed500ace7c672c734701c9989cc58894f3bb03745ca29",
+   "url": "https://github.com/saleh39990-star/shs-control./releases/download/maps-2026-11/jubail.shsmap",
+   "sq": [
+    325215,
+    325216,
+    325217,
+    326215,
+    326216,
+    326217,
+    327215,
+    327216,
+    327217
+   ]
+  },
+  {
+   "id": "ahsa",
+   "name": "الأحساء والعقير",
+   "en": "Al-Ahsa and Uqair",
+   "date": "2026-11",
+   "size": 125605717,
+   "sha256": "96613dad5a60d7a19ddce814508716398abebe39a1b41761289f1cd2d972dbd1",
+   "url": "https://github.com/saleh39990-star/shs-control./releases/download/maps-2026-11/ahsa.shsmap",
+   "sq": [
+    325218,
+    325219,
+    325220,
+    326218,
+    326219,
+    326220,
+    327218,
+    327219,
+    327220,
+    328218,
+    328219,
+    328220
+   ]
+  },
+  {
+   "id": "summan",
+   "name": "النعيرية والصمان",
+   "en": "Nariyah and Summan",
+   "date": "2026-11",
+   "size": 121957030,
+   "sha256": "45c3bda7d1043839065a1294957ec1b0b5f6bb6f3504bbe2d20f6b1a7f9ca81a",
+   "url": "https://github.com/saleh39990-star/shs-control./releases/download/maps-2026-11/summan.shsmap",
+   "sq": [
+    322214,
+    322215,
+    322216,
+    322217,
+    323214,
+    323215,
+    323216,
+    323217,
+    324214,
+    324215,
+    324216,
+    324217
+   ]
+  },
+  {
+   "id": "khafji",
+   "name": "الخفجي والسفانية",
+   "en": "Khafji and Safaniyah",
+   "date": "2026-11",
+   "size": 26569658,
+   "sha256": "22feb72db6fafdad3eef3ba1f6c1b5101029437239a754f02d29801eb10098bc",
+   "url": "https://github.com/saleh39990-star/shs-control./releases/download/maps-2026-11/khafji.shsmap",
+   "sq": [
+    323213,
+    324213,
+    325213,
+    326213,
+    325214,
+    326214
+   ]
+  },
+  {
+   "id": "riyadh",
+   "name": "الرياض والدهناء",
+   "en": "Riyadh and Dahna",
+   "date": "2026-11",
+   "size": 161221834,
+   "sha256": "935b0c421bdd90f8345b09c17a23c9510c0dfeefea7b2fa22eb30f83eb1eac49",
+   "url": "https://github.com/saleh39990-star/shs-control./releases/download/maps-2026-11/riyadh.shsmap",
+   "sq": [
+    321218,
+    321219,
+    321220,
+    322218,
+    322219,
+    322220,
+    323218,
+    323219,
+    323220,
+    324218,
+    324219,
+    324220
+   ]
+  },
+  {
+   "id": "yabrin",
+   "name": "يبرين وشمال الربع الخالي",
+   "en": "Yabrin and north Empty Quarter",
+   "date": "2026-11",
+   "size": 89455106,
+   "sha256": "d0d2f15a2e109cddac0b2d702d952dbd44747facd584eb808885a31509a92d25",
+   "url": "https://github.com/saleh39990-star/shs-control./releases/download/maps-2026-11/yabrin.shsmap",
+   "sq": [
+    324221,
+    324222,
+    325221,
+    325222,
+    326221,
+    326222,
+    327221,
+    327222,
+    328221,
+    328222
+   ]
+  },
+  {
+   "id": "batin",
+   "name": "حفر الباطن",
+   "en": "Hafar Al-Batin",
+   "date": "2026-11",
+   "size": 101428740,
+   "sha256": "75d58d6403898ce3ce2baec33697442e7e534693dc31b4121fcef06b79457ffd",
+   "url": "https://github.com/saleh39990-star/shs-control./releases/download/maps-2026-11/batin.shsmap",
+   "sq": [
+    320213,
+    321213,
+    322213,
+    320214,
+    320215,
+    320216,
+    321214,
+    321215,
+    321216
+   ]
+  }
+ ]
+}
