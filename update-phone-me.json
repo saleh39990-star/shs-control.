@@ -1,9 +1,9 @@
 {
- "code": 49,
- "name": "1.39.0-beta",
+ "code": 50,
+ "name": "1.40.0-beta",
  "apk": "SHS-Remote-Me.apk",
- "size": 1920634,
- "sha256": "07062be43d01f67c5508fcabbce5fcfa233c6e8c08a486b7d7def95138b91e23",
- "notes": "• «يشحن» صار من السيارة نفسها، ومعه الوقت الباقي على اكتمال الشحن\n• مدى البنزين جنب مدى الكهرباء، في الرئيسية والودجت\n• الإعدادات في ثلاث مجموعات: التنبيهات، الاتصال بالسيارة، التطبيق\n• حدّث تطبيق السيارة إلى 5.6.5 معه",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./00a4fa59f94304b4e3c1ba3f151847e6e2a321ef/SHS-Remote-Me.apk"
+ "size": 2977431,
+ "sha256": "7c4d2b4a700b7f27d0ee8bf157aa0763dbfe4223a3efc15153a39cc7001ac8d7",
+ "notes": "• الخريطة صار عليها أسماء المدن والطرق والدروب والمحطات\n• زر «الأماكن» في الخريطة: أقرب المحطات للسيارة، وأماكن الكشتات، وأشهر الأماكن، وبحث بالاسم\n• صعوبة الوصول على J8 لكل مكان، وتفتحه في خرائط Google بضغطة\n• حدّث تطبيق السيارة إلى 5.6.7 معه",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./344117fa9fd3abe72feaf48c3f5b5adef0189b7c/SHS-Remote-Me.apk"
 }
