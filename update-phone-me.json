@@ -1,9 +1,9 @@
 {
- "code": 50,
- "name": "1.40.0-beta",
- "apk": "SHS-Remote-Me.apk",
- "size": 2977431,
- "sha256": "7c4d2b4a700b7f27d0ee8bf157aa0763dbfe4223a3efc15153a39cc7001ac8d7",
- "notes": "• الخريطة صار عليها أسماء المدن والطرق والدروب والمحطات\n• زر «الأماكن» في الخريطة: أقرب المحطات للسيارة، وأماكن الكشتات، وأشهر الأماكن، وبحث بالاسم\n• صعوبة الوصول على J8 لكل مكان، وتفتحه في خرائط Google بضغطة\n• حدّث تطبيق السيارة إلى 5.6.7 معه",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./344117fa9fd3abe72feaf48c3f5b5adef0189b7c/SHS-Remote-Me.apk"
+ "code": 52,
+ "name": "1.42.0-beta",
+ "apk": "SHS-Remote.apk",
+ "size": 3018779,
+ "sha256": "8e9c65f27953103a05662ab41fad04f46860c7a8029fe19d5f812acc63f43646",
+ "notes": "• صفحة جديدة: «تجهيز السيارة» (الإعدادات ← الاتصال بالسيارة)\n• توصّل بكيبل USB وتعطي تطبيق السيارة كل صلاحياته دفعة وحدة، بدون JCarTools ولا أي تطبيق خارجي",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./707213dd43cf8935756f08568e0468d6167c84e8/SHS-Remote.apk"
 }
