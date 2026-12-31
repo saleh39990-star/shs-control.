@@ -1,9 +1,9 @@
 {
- "code": 183,
- "name": "5.8.2-beta",
+ "code": 184,
+ "name": "5.8.3-beta",
  "apk": "SHS-Control.apk",
- "size": 9687370,
- "sha256": "916f13396d6aa096ba050d89e920b14e09ca0c6233c86bba4002765f17c6ac0d",
- "notes": "• نسخة بيتا للتجربة\n• إصلاح: صفحة محاكي الألعاب ما كانت تنفتح، الحين تطلب اسمك وكلمة السر وتنفتح\n• جديد: ملء الشاشة لصفحات السيرفر\n• جديد: اختصار يفتح المحاكي مباشرة: في الرئيسية من «السيرفر» ← «إعداد»، ولزر الدركسون من «أزرار الدركسون»",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./d564ff5df068dcd3faedaa4190c3bbc7731d68c2/SHS-Control.apk"
+ "size": 9693490,
+ "sha256": "21368b773f4d317e3af57d217c31e0c6ba7af0bf515dfb2012abe690847b840a",
+ "notes": "• نسخة بيتا للتجربة\n• إصلاح: آخر صفحات السيرفر كان ينقص تحت الشاشة وما ينزل له\n• جديد: يد التحكم تشتغل داخل صفحات السيرفر (محاكي الألعاب) والسيارة على P",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./a3d7528d2a22d85ae4014a5896009d5ea1d1713e/SHS-Control.apk"
 }
