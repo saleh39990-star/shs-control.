@@ -1,9 +1,9 @@
 {
- "code": 54,
- "name": "1.44.0-beta",
+ "code": 55,
+ "name": "1.45.0-beta",
  "apk": "SHS-Remote-Me.apk",
- "size": 3035383,
- "sha256": "cf8b060674ab5a65e019806a47da033eaa50de5d9119cd9c67f5dcd3d8e83f68",
- "notes": "• أوامر صفحة «البيت» يعرف السيرفر الحين إنها من الجوال\n• من الجوال ينضبط المكيف بس (وقت التخييم أو الانتظار)، والمقاعد من السيارة\n• تحتاج إضافة السيارة 1.7.0 في Home Assistant",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./7811eb7b958d943efdd3501b977ab47962768f62/SHS-Remote-Me.apk"
+ "size": 3043155,
+ "sha256": "de91e368a1b0f0d8733e584d997b7e6194d677c842e71941cf9679702e024f23",
+ "notes": "• «البيت» و«الداش كام» صاروا أزرار في الرئيسية، بدل زرين ما يشتغلون إلا وقت التخييم\n• صفحة «البيت»: الرد تحت خانة الكتابة، وأزرار السيارة لحالها وأزرار البيت لحالها\n• صفحة «البيت» ترجع تتصل لحالها لو انقطع النت\n• شريط سفلي بأيقونات أوضح",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./da945f70277c0d50d739685d32cf8ed38c5d517f/SHS-Remote-Me.apk"
 }
