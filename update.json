@@ -1,9 +1,9 @@
 {
- "code": 174,
- "name": "5.7.3",
+ "code": 175,
+ "name": "5.7.4",
  "apk": "SHS-Control.apk",
- "size": 9591686,
- "sha256": "610df5f7996370560064db67d439aa0d46f5e6ccc7261849872985b39aff89b1",
- "notes": "• زر «انتظار» انتقل لأعلى الرئيسية بجنب وضع القيادة، ويظهر فقط والقير على P\n• الشريط السفلي صار أوسع",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./6066daaa4901a89af8be5d39cda6b7f7495ffc9d/SHS-Control.apk"
+ "size": 9592030,
+ "sha256": "22a287ddc667d1ee0cceaf0afdeb4ee7851e70550721134f7b83581c715ecefe",
+ "notes": "• إصلاح: صفحة المكيف كانت تومض بنصف الحجم عند تشغيل المكيف من التطبيق\n• و«إقفال صفحة المكيف» شغّال: ما تطلع إلا لما تفتحها أنت (ضغطة مطولة على درجة الحرارة)",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./7b178eaccc5035c6d7c7339346ab4b362f320130/SHS-Control.apk"
 }
