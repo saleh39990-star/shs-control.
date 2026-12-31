@@ -1,9 +1,9 @@
 {
- "code": 179,
- "name": "5.7.8-beta",
+ "code": 180,
+ "name": "5.7.9-beta",
  "apk": "SHS-Control.apk",
- "size": 9609842,
- "sha256": "be46993bb979fa14882f6fc0d48acfcacce09a9231c3d07925557e535ac241bd",
- "notes": "• نسخة بيتا للتجربة\n• إصلاح: التطبيق كان يطيح لو سكّرته أو غيّرت لونه وهو ينتظر رد أمر للسيارة من صفحة «البيت»",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./097ea105eba63cf4127659db36c2d97d763bc3a5/SHS-Control.apk"
+ "size": 9627414,
+ "sha256": "ba7b513b5c5b49c17520bd2f04b746b635d8defc4d26fc65e4461bfa85f47503",
+ "notes": "• نسخة بيتا للتجربة\n• جديد: «المساعد الصوتي» من زر الصوت في الدركسون. ضغطة قصيرة وتكلم: المكيف والمقاعد والبيت. ضغطة مطوّلة: المساعد الأصلي\n• مطفأ حتى تشغّله من الإعدادات ← الاختصارات والنوافذ، ويحتاج إضافة Home Assistant 1.6\n• لو السيرفر أو النت طافي يرجع الزر للمساعد الأصلي",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./4d353e7967d2749e0128f8ad7d14943e79e64da1/SHS-Control.apk"
 }
