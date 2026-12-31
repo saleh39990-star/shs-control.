@@ -1,9 +1,9 @@
 {
- "code": 176,
- "name": "5.7.5",
+ "code": 177,
+ "name": "5.7.6-beta",
  "apk": "SHS-Control.apk",
- "size": 9590426,
- "sha256": "4e487c1efde2b169dc8d54c77b93894633672f29bc57607039d8236a5769c7d2",
- "notes": "• الرئيسية أخف: ما تعيد رسم نفسها والسيارة واقفة\n• زر «الانتظار شغّال» ما يلمس بطاقة قفل السيارة\n• صفحة المكيف تبقى مقفلة حتى لو طفت السيارة وهي مفتوحة\n• تنظيف كلمات قديمة غير مستخدمة",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./6a5c725b56c733b8a57f17b1793e134a0d85a952/SHS-Control.apk"
+ "size": 9603830,
+ "sha256": "c019ecc19822a10a28750446da4a4cf46ede83b8db10c7c1ef094ead5217312d",
+ "notes": "• نسخة بيتا للتجربة\n• صفحة «البيت» في «المزيد»: أوامر للبيت بالكتابة أو بأزرار سريعة\n• تحتاج تحديث إضافة Home Assistant إلى 1.4.0\n• زر «تجربة المايك» يبيّن هل السيارة تعطي المايك للتطبيق",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./9a3077dedf078f5f31c40083f811f40b3f3105fa/SHS-Control.apk"
 }
