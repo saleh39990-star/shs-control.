@@ -1,9 +1,9 @@
 {
- "code": 175,
- "name": "5.7.4",
+ "code": 176,
+ "name": "5.7.5",
  "apk": "SHS-Control.apk",
- "size": 9592030,
- "sha256": "22a287ddc667d1ee0cceaf0afdeb4ee7851e70550721134f7b83581c715ecefe",
- "notes": "• إصلاح: صفحة المكيف كانت تومض بنصف الحجم عند تشغيل المكيف من التطبيق\n• و«إقفال صفحة المكيف» شغّال: ما تطلع إلا لما تفتحها أنت (ضغطة مطولة على درجة الحرارة)",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./7b178eaccc5035c6d7c7339346ab4b362f320130/SHS-Control.apk"
+ "size": 9590426,
+ "sha256": "4e487c1efde2b169dc8d54c77b93894633672f29bc57607039d8236a5769c7d2",
+ "notes": "• الرئيسية أخف: ما تعيد رسم نفسها والسيارة واقفة\n• زر «الانتظار شغّال» ما يلمس بطاقة قفل السيارة\n• صفحة المكيف تبقى مقفلة حتى لو طفت السيارة وهي مفتوحة\n• تنظيف كلمات قديمة غير مستخدمة",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./6a5c725b56c733b8a57f17b1793e134a0d85a952/SHS-Control.apk"
 }
