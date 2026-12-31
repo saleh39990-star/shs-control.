@@ -1,9 +1,9 @@
 {
- "code": 178,
- "name": "5.7.7-beta",
+ "code": 179,
+ "name": "5.7.8-beta",
  "apk": "SHS-Control.apk",
- "size": 9609378,
- "sha256": "c17ef648fc009066a13729a1f7c0f51a6374b4d5428db0bcf03cd98fb50a9859",
- "notes": "• نسخة بيتا للتجربة\n• صفحة «البيت»: اطلب المكيف والمقاعد بكلامك (حرارة، مروحة، تسخين، تهوية)\n• اسأل عن حالة السيارة: البطارية والمدى والبنزين والقفل وغيرها\n• تحتاج تحديث إضافة Home Assistant إلى 1.5.0",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./0ae170482faed1fbaffd813a47494bbd654de601/SHS-Control.apk"
+ "size": 9609842,
+ "sha256": "be46993bb979fa14882f6fc0d48acfcacce09a9231c3d07925557e535ac241bd",
+ "notes": "• نسخة بيتا للتجربة\n• إصلاح: التطبيق كان يطيح لو سكّرته أو غيّرت لونه وهو ينتظر رد أمر للسيارة من صفحة «البيت»",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./097ea105eba63cf4127659db36c2d97d763bc3a5/SHS-Control.apk"
 }
