@@ -1,9 +1,9 @@
 {
- "code": 52,
- "name": "1.42.0-beta",
- "apk": "SHS-Remote.apk",
- "size": 3018779,
- "sha256": "8e9c65f27953103a05662ab41fad04f46860c7a8029fe19d5f812acc63f43646",
- "notes": "• صفحة جديدة: «تجهيز السيارة» (الإعدادات ← الاتصال بالسيارة)\n• توصّل بكيبل USB وتعطي تطبيق السيارة كل صلاحياته دفعة وحدة، بدون JCarTools ولا أي تطبيق خارجي",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./707213dd43cf8935756f08568e0468d6167c84e8/SHS-Remote.apk"
+ "code": 53,
+ "name": "1.43.0-beta",
+ "apk": "SHS-Remote-Me.apk",
+ "size": 3035363,
+ "sha256": "764ef8737afb5c15285932c671fb7702ea74b49bc1a9bf0e582577ab05232e7d",
+ "notes": "• صفحة جديدة «البيت»: اكتب أمر للبيت أو سؤال عن سيارتك، من أي مكان وبدون VPN\n• ثمانية أزرار جاهزة، وضغطة مطوّلة على الزر تغيّر كلامه\n• مكيف السيارة من الجوال وقت التخييم أو الانتظار فقط، والمقاعد ما تنضبط من الجوال\n• تحتاج إضافة السيارة 1.5.0 في Home Assistant",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./cb1251d2db7207a5fad6015b9e4515dfc6b9bf30/SHS-Remote-Me.apk"
 }
