@@ -1,9 +1,9 @@
 {
- "code": 173,
- "name": "5.7.2",
+ "code": 174,
+ "name": "5.7.3",
  "apk": "SHS-Control.apk",
- "size": 9591406,
- "sha256": "59f2c929795787f396b2e59b474a899da079a4170e119c4371b32eed42229629",
- "notes": "• إصلاح: صفحة مكيف السيارة كانت تختفي وما ترجع بعد تشغيل «إقفال صفحة المكيف»\n• لإرجاعها: الإعدادات ← المظهر ← «افتح صفحة المكيف»، أو ضغطة مطولة على درجة الحرارة في الشريط\n• إطفاء خيار الإقفال يرجّعها على طول",
- "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./f868dd0e0edb0120dc4cb318fb13eec62320ef17/SHS-Control.apk"
+ "size": 9591686,
+ "sha256": "610df5f7996370560064db67d439aa0d46f5e6ccc7261849872985b39aff89b1",
+ "notes": "• زر «انتظار» انتقل لأعلى الرئيسية بجنب وضع القيادة، ويظهر فقط والقير على P\n• الشريط السفلي صار أوسع",
+ "url": "https://raw.githubusercontent.com/saleh39990-star/shs-control./6066daaa4901a89af8be5d39cda6b7f7495ffc9d/SHS-Control.apk"
 }
